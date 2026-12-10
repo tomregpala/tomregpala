@@ -12,7 +12,7 @@ An R analysis workflow I built during the research for [our paper](https://doi.o
 
 **[seniorProj-distortion-pedal](https://github.com/tomregpala/seniorProj-distortion-pedal)** — KiCad
 
-A two-layer PCB fitting a JFET noise-gated guitar distortion circuit into a standard 1590B enclosure. The first fabricated board didn't work — the repo documents the four design faults that explain why, each with its fix, and what changes in rev 2.
+A two-layer PCB fitting a JFET noise-gated guitar distortion circuit into a 1590B-size enclosure. The first fabricated board didn't work — the repo documents the four design faults that explain why, each with its fix, and what changes in rev 2.
 
 **AUTO-BOTS** — PyTorch / CUDA streams, not public
 
